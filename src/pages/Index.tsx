@@ -6,6 +6,7 @@ import CategoriesSection from '@/components/CategoriesSection';
 import StatsSection from '@/components/StatsSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import Footer from '@/components/Footer';
+import { Chatbot } from '@/components/Chatbot';
 import { properties } from '@/data/mockData';
 import { ArrowRight } from 'lucide-react';
 
@@ -99,6 +100,7 @@ export default function Index() {
       </section>
 
       <Footer />
+      <Chatbot />
     </div>
   );
 }
