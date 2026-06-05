@@ -60,6 +60,11 @@ Run Playwright tests:
 ```bash
 bun playwright
 ```
-# real-estate-project
-# real-estate-project
-# real-estate-project
+
+## AI Chatbot Assistant
+
+A floating chatbot assistant helps new members navigate the platform:
+- Answer questions about properties, agencies, and features
+- Provide helpful navigation guidance
+- Modern, responsive UI that matches the design system
+# RealEstate_project
